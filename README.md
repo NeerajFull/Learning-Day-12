@@ -10,7 +10,7 @@
    - Fiber architecture introduction
 
 
-2. JS core
+2. ✅ JS core
    - Object.create() - Create object with prototype
    - Array.isArray() - Check if value is array
    - String.prototype.trim() - Remove whitespace
